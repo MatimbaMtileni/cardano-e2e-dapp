@@ -1,0 +1,4 @@
+node_modules
+dist
+.cabal-sandbox
+cabal.project.local

@@ -1,0 +1,6 @@
+-- Helios example: simple swap requiring preimage whose sha256 matches expected hash
+expected_hash : bytes = 0x0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+
+func validator(datum : bytes, redeemer : bytes, ctx : ScriptContext) -> bool {
+  return sha256(redeemer) == expected_hash
+}
